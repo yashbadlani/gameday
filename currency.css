@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+form{
+    border: 2px solid black;
+    background-color: lightcoral;
+}
+drop-down{
+    display:flex ;
+    flex-direction: row;
+    gap: 5px;
+}
